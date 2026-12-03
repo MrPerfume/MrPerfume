@@ -110,7 +110,7 @@
     <text x="16" y="56" class="m" font-size="12.5" fill="#C9D1D9"><tspan fill="#28C840">➜</tspan> <tspan fill="#5EEAD4">~</tspan> ls ./building</text>
     <text x="16" y="80" class="m" font-size="12.5" fill="#C9D1D9">🎬 translate-video  <tspan fill="#6E7681">视频配音</tspan></text>
     <text x="16" y="100" class="m" font-size="12.5" fill="#C9D1D9">🗂️ tabflow          <tspan fill="#6E7681">标签页</tspan></text>
-    <text x="16" y="120" class="m" font-size="12.5" fill="#C9D1D9">🃏 hsbg-ai          <tspan fill="#6E7681">PPO v7</tspan></text>
+    <text x="16" y="120" class="m" font-size="12.5" fill="#C9D1D9">🃏 game-ai          <tspan fill="#6E7681">PPO v7</tspan></text>
     <text x="16" y="140" class="m" font-size="12.5" fill="#C9D1D9">🔧 plc-workbench    <tspan fill="#6E7681">WIP</tspan></text>
     <text x="16" y="162" class="m" font-size="12.5" fill="#C9D1D9"><tspan fill="#28C840">➜</tspan> <tspan fill="#5EEAD4">~</tspan> <tspan class="cursor" fill="#C9D1D9">▌</tspan></text>
   </g>

@@ -34,7 +34,7 @@
     <td width="50%" valign="top">
       <h3>⚡ 最近在玩</h3>
       <ul>
-        <li>🃏 用强化学习训练酒馆战棋 AI，顺便做个实时军师</li>
+        <li>🃏 用强化学习训练卡牌对战 AI，顺便做个实时军师</li>
         <li>🔧 给西门子 PLC 工程做离线浏览、对比和单测工具</li>
         <li>✍️ 自用的多平台图文成稿桌面应用</li>
         <li>🎬 英文视频一键转中文配音</li>
@@ -84,7 +84,7 @@
 
 | 项目 | 干什么的 | 技术 | 状态 |
 | :---: | :--- | :---: | :---: |
-| 🃏 **酒馆战棋 AI** | 模仿学习 + PPO 训练的 8 人对局 AI，读游戏日志实时给出操作建议和站位模拟 | `PyTorch` · `Python` | <img src="https://img.shields.io/badge/PPO-v7-0F766E?style=flat-square" alt=""> |
+| 🃏 **卡牌对战 AI** | 模仿学习 + PPO 训练的 8 人对局 AI，读游戏日志实时给出操作建议和站位模拟 | `PyTorch` · `Python` | <img src="https://img.shields.io/badge/PPO-v7-0F766E?style=flat-square" alt=""> |
 | 🔧 **PLC Workbench** | 西门子 TIA Portal 工程离线浏览、版本对比、块级单元测试 CLI | `Electron` · `React` · `.NET` | <img src="https://img.shields.io/badge/原型-0284C7?style=flat-square" alt=""> |
 | ✍️ **OmniPost** | 一稿多平台的图文成稿工具，X / 小红书 / 公众号各出一版 | `Electron` · `SQLite` | <img src="https://img.shields.io/badge/自用中-4F46E5?style=flat-square" alt=""> |
 | 📈 **ValueTrace** | 读财报 PDF、抽数据、记判断的个人投研笔记 | `FastAPI` · `Next.js` · `PostgreSQL` | <img src="https://img.shields.io/badge/慢慢做-64748B?style=flat-square" alt=""> |
